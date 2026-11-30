@@ -13,7 +13,7 @@ const options = {
         },
         servers: [
             {
-                url: 'https://chalysh.pro/quote_api',
+                url: 'https://chalysh.dev/quote_api',
                 description: 'Production server',
             },
             {
